@@ -22,20 +22,50 @@ A Python Tic Tac Toe game with both Terminal and GUI versions.
 - Tkinter
 
 ---
+# How to Run the Project
 
-## Run Terminal Version
+## Step 1 — Download the Project
+
+Click the green **Code** button on GitHub and select:
+
+```bash
+Download ZIP
+```
+
+Extract the ZIP file to your computer.
+
+---
+
+## Step 2 — Open Project Folder
+
+Open the project folder in:
+- VS Code
+- PyCharm
+- or any Python editor
+
+---
+
+## Step 3 — Run Terminal Version
+
+Open terminal inside the project folder and run:
 
 ```bash
 python main.py
 ```
 
+This launches the terminal-based Tic Tac Toe game.
+
 ---
 
-## Run GUI Version
+## Step 4 — Run GUI Version
+
+Open terminal inside the project folder and run:
 
 ```bash
 python gui.py
 ```
+
+This launches the graphical Tic Tac Toe window.
 
 ---
 
